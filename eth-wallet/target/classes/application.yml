@@ -1,0 +1,4 @@
+# Spring Boot配置
+spring:
+  application:
+    name: eth-wallet
